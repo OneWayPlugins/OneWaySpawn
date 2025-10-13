@@ -1,0 +1,4 @@
+name: OneWaySpawn
+version: '1.0'
+main: net.onewaycraft.oneWaySpawn.OneWaySpawn
+api-version: '1.21'
