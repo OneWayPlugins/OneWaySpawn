@@ -1,0 +1,22 @@
+spawn:
+  world: world
+  center:
+    x: 0
+    z: 0
+  radius: 500
+  max-attempts: 32
+  blocked-blocks:
+    - LAVA
+    - WATER
+
+# Force respawn at random spawn location instead of bed/anchor (true to enable)
+respawn-at-spawn: true
+
+# Teleport delay in seconds (0 to disable)
+teleport-delay: 3
+
+# Cooldown between /spawn commands in seconds (0 to disable)
+cooldown: 60
+
+# Cancel teleport if player moves during delay
+cancel-on-move: true

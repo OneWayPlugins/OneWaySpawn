@@ -1,0 +1,30 @@
+# OneWaySpawn Language File
+# Use '&' for color codes (e.g., &a = green, &c = red, &e = yellow)
+
+# Command messages
+command:
+  player-only: "&cApenas jogadores podem usar este comando."
+  teleported: "&aTeleportado para o spawn!"
+  teleport-failed: "&cErro ao tentar teleportar. Tente novamente."
+
+# Teleport messages
+teleport:
+  starting: "&eTeleportando em &b{seconds}&e segundos. Nao se mova!"
+  countdown: "&eTeleportando em &b{seconds}&e..."
+  cancelled-moved: "&cTeleporte cancelado! Voce se moveu."
+  already-pending: "&cVoce ja tem um teleporte pendente!"
+
+# Cooldown messages
+cooldown:
+  active: "&cAguarde &b{time}&c antes de usar /spawn novamente."
+
+# Plugin messages
+plugin:
+  enabled: "&aOneWaySpawn habilitado com sucesso!"
+  disabled: "&cOneWaySpawn desabilitado."
+  config-reloaded: "&aConfiguracao recarregada com sucesso!"
+
+# Error messages
+error:
+  invalid-material: "&cMaterial invalido na lista de bloqueados: {material}"
+  no-spawn-found: "&cNao foi possivel encontrar um local de spawn seguro."
